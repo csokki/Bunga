@@ -2,7 +2,7 @@
 
 _Last updated: 2025-__-___
 
-These Terms of Service ("Terms") govern the use of the Discord bot **<YourBotName>** ("the Bot").  
+These Terms of Service ("Terms") govern the use of the Discord bot **BUNGA** ("the Bot").  
 By inviting or using the Bot on your Discord server or account, you agree to these Terms.
 
 If you do not agree with these Terms, you must remove the Bot from your server and stop using it.
@@ -11,7 +11,7 @@ If you do not agree with these Terms, you must remove the Bot from your server a
 
 ## 1. Description of the Bot
 
-<YourBotName> is a multifunctional Discord bot that may include (depending on configuration):
+Bunga is a multifunctional Discord bot that may include (depending on configuration):
 
 - Moderation tools (warnings, mutes, bans, auto-moderation)
 - Ticket system and support tools
@@ -135,7 +135,7 @@ These Terms may be updated from time to time.
 If you continue to use the Bot after changes are published, you agree to the updated Terms.
 
 You can always view the latest version at this link:
-- `https://github.com/csokki/bunga>/blob/main/TERMS_OF_SERVICE.md`
+- `https://github.com/csokki/bunga/blob/main/TERMS_OF_SERVICE.md`
 
 ---
 
